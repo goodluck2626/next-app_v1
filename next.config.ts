@@ -3,7 +3,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   images: {
-    remotePatterns: [{ hostname: "files.stripe.com"}],  
+    remotePatterns: [{
+      protocol: "https",
+      hostname: "*.stripe.com",
+      pathname: "/**",
+    }],  
   },
 };
 
